@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timeline</title>
+</head>
+<body>
+  <div class="app">
+    <div class="timeline-wrapper">
+      <div class="timeline-line"></div>
+      <div id="timeline" class="timeline"></div>
+    </div>
+
+    <div class="composer">
+      <input id="post-input" class="composer__input" type="text" placeholder="Введите текст и нажмите Enter..." autocomplete="off" />
+    </div>
+  </div>
+
+  <div class="modal hidden" id="coords-modal">
+    <div class="modal__content">
+      <h3 class="modal__title">Что-то пошло не так</h3>
+      <p class="modal__text">К сожалению, нам не удалось определить ваше местоположение, пожалуйста, дайте разрешение на использование геолокации, либо введите координаты вручную.</p>
+      <label class="modal__label">
+        Широта и долгота через запятую
+        <input type="text" id="coords-input" class="modal__input" placeholder="51.50851, -0.12572" autocomplete="off" />
+      </label>
+      <div class="modal__error" id="coords-error"></div>
+      <div class="modal__actions">
+        <button type="button" class="btn" id="modal-cancel">Отмена</button>
+        <button type="button" class="btn btn--primary" id="modal-ok">OK</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
